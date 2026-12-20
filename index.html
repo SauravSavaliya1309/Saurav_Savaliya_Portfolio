@@ -1891,6 +1891,71 @@
         display: flex
       }
     }
+
+    /* ── RESPONSIVE / LONG GERMAN WORDS ── */
+    html {
+      overflow-x: hidden
+    }
+
+    .hero>*,
+    .hero-visual,
+    .hero-visual svg {
+      min-width: 0;
+      max-width: 100%
+    }
+
+    .hero>.hero-glow {
+      max-width: none
+    }
+
+    @media(max-width:380px) {
+      .hero-stats {
+        gap: 14px;
+        padding: 18px 14px
+      }
+
+      .hero-stats .stat-num {
+        font-size: 1.45rem
+      }
+
+      .hero-stats .stat-label {
+        font-size: .62rem;
+        letter-spacing: .04em
+      }
+    }
+
+    .contact-grid>*,
+    .about-grid>*,
+    .exp-grid>*,
+    .achieve-grid>*,
+    .edu-wrapper>*,
+    .hero-inner>*,
+    .hero-content>* {
+      min-width: 0
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    p,
+    li,
+    .hero-title,
+    .contact-sub {
+      overflow-wrap: break-word;
+      hyphens: auto;
+      -webkit-hyphens: auto
+    }
+
+    html[lang="de"] h2 {
+      font-size: clamp(1.55rem, 3.3vw, 2.35rem)
+    }
+
+    @media(max-width:768px) {
+      html[lang="de"] h2 {
+        font-size: clamp(1.45rem, 6.2vw, 2.1rem)
+      }
+    }
   </style>
 </head>
 
