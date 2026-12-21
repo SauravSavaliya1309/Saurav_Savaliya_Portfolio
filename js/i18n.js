@@ -10,8 +10,8 @@
                 desc: 'WordPress- & Frontend-Entwickler mit über 4,5 Jahren Erfahrung. HTML5, CSS3, Tailwind, Elementor, Shopify. Über 30 realisierte Websites. Jetzt verfügbar.' }
         };
         var ROLES = {
-          en: ['WordPress Developer', 'Frontend Developer', 'Shopify Developer', 'Web Designer', 'UI/UX Designer'],
-          de: ['WordPress-Entwickler', 'Frontend-Entwickler', 'Shopify-Entwickler', 'Webdesigner', 'UI/UX-Designer']
+          en: ['WordPress Developer', 'Frontend Developer', 'Shopify Developer', 'Web Designer'],
+          de: ['WordPress-Entwickler', 'Frontend-Entwickler', 'Shopify-Entwickler', 'Webdesigner']
         };
         var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         var root = document.documentElement;
